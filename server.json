@@ -1,0 +1,52 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.cmendezs/mcp-fawtara-om",
+  "description": "MCP server for Oman Fawtara e-invoicing (PINT OM)",
+  "repository": {
+    "url": "https://github.com/cmendezs/mcp-fawtara-om",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "mcp-fawtara-om",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "LOG_LEVEL",
+          "description": "Logging level: DEBUG, INFO (default), WARNING, or ERROR",
+          "isRequired": false,
+          "format": "string"
+        },
+        {
+          "name": "OM_PINT_BILLING_ARTEFACTS_DIR",
+          "description": "Folder holding the unzipped PINT OM billing resources; needed to validate billing invoices",
+          "isRequired": false,
+          "format": "filepath"
+        },
+        {
+          "name": "OM_PINT_SELFBILLING_ARTEFACTS_DIR",
+          "description": "Folder holding the unzipped PINT OM self-billing resources",
+          "isRequired": false,
+          "format": "filepath"
+        },
+        {
+          "name": "OM_TDD_ARTEFACTS_DIR",
+          "description": "Folder holding the unzipped Oman TDD resources",
+          "isRequired": false,
+          "format": "filepath"
+        },
+        {
+          "name": "UBL_21_XSD_DIR",
+          "description": "OASIS UBL 2.1 xsdrt folder (holding common/); needed to validate a TDD",
+          "isRequired": false,
+          "format": "filepath"
+        }
+      ]
+    }
+  ]
+}

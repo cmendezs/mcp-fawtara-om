@@ -1,0 +1,17 @@
+# mcp-fawtara-om
+
+> MCP server for Oman Fawtara e-invoicing: PINT OM invoices, offline validation, parsing
+
+## Docs
+
+- [Overview](https://cmendezs.github.io/mcp-fawtara-om/): the full README — what this server does, installation, configuration, available tools
+- [Tools](https://cmendezs.github.io/mcp-fawtara-om/tools/): full MCP tool reference
+- [Changelog](https://cmendezs.github.io/mcp-fawtara-om/changelog/): version history
+- [Contributing](https://cmendezs.github.io/mcp-fawtara-om/contributing/): dev setup and PR checklist
+- [Security](https://cmendezs.github.io/mcp-fawtara-om/security/): vulnerability disclosure policy
+
+## Links
+
+- [PyPI](https://pypi.org/project/mcp-fawtara-om/)
+- [MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.cmendezs/mcp-fawtara-om)
+- [GitHub](https://github.com/cmendezs/mcp-fawtara-om)
